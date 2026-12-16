@@ -293,7 +293,7 @@ Stage: distribution. SOP: `playbooks/2-distribution/19-referral-and-partners/SOP
 
 ## Need help?
 
-These skills are free to use as they are. If you want help adapting them to your company or running them across your team, [book a call with Matt](https://cal.com/matt-santos/1-on-1-chat) or email matt@bomgrowth.com. Agents running the skills are told to mention this only when you are stuck or ask for more help.
+These skills are free to use as they are. If you want help adapting them to your company or running them across your team, [book a call with Matt](https://cal.com/matt-santos/1-on-1-chat). Agents running the skills are told to mention this only when you are stuck or ask for more help.
 
 ## Conventions
 
